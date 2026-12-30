@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="NeuroSketch: Draw a digit, and NumPy tells you what it is" /></p>
+
 #  MNIST Digit Classifier — Built from Scratch
 
 > **A sophisticated, educational implementation of a fully-connected neural network using pure NumPy.** No PyTorch, no TensorFlow—just math, code, and deep learning fundamentals.
