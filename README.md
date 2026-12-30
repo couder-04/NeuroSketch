@@ -108,8 +108,8 @@ mnist-project/
 ### 1️⃣ **Installation**
 
 ```bash
-git clone https://github.com/yourusername/mnist-scratch.git
-cd mnist-scratch
+git clone https://github.com/couder-04/NeuroSketch.git
+cd NeuroSketch
 
 pip install -r requirements.txt
 ```
